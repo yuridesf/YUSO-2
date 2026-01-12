@@ -1,1 +1,3 @@
-# YUSO-2
+# Goodara
+
+Projeto anteriormente identificado como YUSO-2.
