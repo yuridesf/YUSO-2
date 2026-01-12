@@ -1,1 +1,3 @@
-# YUSO-2
+# Goodara
+
+Uma plataforma inovadora para soluções inteligentes.
