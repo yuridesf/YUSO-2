@@ -1,1 +1,3 @@
-# YUSO-2
+# Nawora
+
+Manifesto da marca disponível em [MANIFESTO.md](./MANIFESTO.md)
